@@ -4,6 +4,7 @@
 
 ⚠️ Основная статья находится [здесь](https://telegra.ph/Toyota-Distributor-Hints-10-20), это дубль, возможно, старый. ⚠️
 
+
 В статье рассматриваются особенности эксплуатации распределителей зажигания (трамблеров) двигателей Toyota 4A/5A/7A-FE c 1991 года выпуска (последнее поколение).
 
 ## Виды трамблеров
@@ -12,13 +13,13 @@
 
 Визуально их можно различить по разъемам - у трамблера без датчика распредвала два разъема - один на 4 контакта, второй на 2. В миру их называют 4+2:
 
-![Трамблер 4+2](https://raw.githubusercontent.com/egony/egony.github.io/refs/heads/master/Devices/Auto/Distributor/Notes/Connectors_4-2.jpg)
+![Connectors\_4-2.jpg](https://raw.githubusercontent.com/egony/egony.github.io/refs/heads/master/Devices/Auto/Distributor/Notes/Connectors_4-2.jpg)
 
 Трамблер 4+2
 
 У трамблера с датчиком распредвала тоже два разъема, но один на 6 контактов, второй на 2. Обычно их называют 6+2:
 
-![Трамблер 6+2](https://raw.githubusercontent.com/egony/egony.github.io/refs/heads/master/Devices/Auto/Distributor/Notes/Connectors_6-2.jpg)
+![Connectors\_6-2.jpg](https://raw.githubusercontent.com/egony/egony.github.io/refs/heads/master/Devices/Auto/Distributor/Notes/Connectors_6-2.jpg)
 
 Трамблер 6+2
 
@@ -40,23 +41,25 @@
 
 Перед снятием трамблера рекомендуется отметить текущее положение трамблера относительно двигателя:
 
-![](https://raw.githubusercontent.com/egony/egony.github.io/refs/heads/master/Devices/Auto/Distributor/Notes/Metka3.jpg)
+![Metka3.jpg](https://raw.githubusercontent.com/egony/egony.github.io/refs/heads/master/Devices/Auto/Distributor/Notes/Metka3.jpg)
 
 Новый трамблер нужно установить по той же метке. Это необходимо чтобы *очень примерно* попасть в требуемый угол зажигания. Настройка угла стробоскопом всё равно необходима и после нее новый трамблер почти наверняка со старой меткой не совпадет.
 
 При извлечении трамблера запомните, в каком положении хвостовик - на его кончике есть метка:
 
-![](https://raw.githubusercontent.com/egony/egony.github.io/refs/heads/master/Devices/Auto/Distributor/Notes/Metka2.jpg)
+![Metka2.jpg](https://raw.githubusercontent.com/egony/egony.github.io/refs/heads/master/Devices/Auto/Distributor/Notes/Metka2.jpg)
 
 Метка на хвостовике нового трамблера должна быть в таком же положении при установке.
 
 Если по каким-то причинам положение метки не известно, можно ориентироваться по отверстию на распредвалу - метка трамблера должна совпадать с краем паза распредвала, расположенным против часовой стрелки от отверстия:
 
-![](https://raw.githubusercontent.com/egony/egony.github.io/refs/heads/master/Devices/Auto/Distributor/Notes/Metka1.jpg)
+![Metka1.jpg](https://raw.githubusercontent.com/egony/egony.github.io/refs/heads/master/Devices/Auto/Distributor/Notes/Metka1.jpg)
+
+Если отверстие в распредвалу отсутствует, остается определять положение только методом тыка. Но не беспокойтесь, неправильно трамблер вы не сможете установить - это физически невозможно.
 
 Высоковольтные провода (бронепровода) подключаются к трамблеру в соответствии со схемой:
 
-![](https://raw.githubusercontent.com/egony/egony.github.io/refs/heads/master/Devices/Auto/Distributor/Notes/Wires2.jpg)
+![Wires2.jpg](https://raw.githubusercontent.com/egony/egony.github.io/refs/heads/master/Devices/Auto/Distributor/Notes/Wires2.jpg)
 
 Обратите внимание - на крышке отлиты номера цилиндров и они совпадают с желтыми цифрами. Так должно быть, но так может быть не всегда - может стоять крышка от трамблера 4E-FE, например - она физически такая же, но цифры отлиты в другом порядке.
 
@@ -64,7 +67,7 @@
 
 > Если у вас провода лежат иначе - исправляйте!
 
-![Бронепровода должны лежать именно так!](https://raw.githubusercontent.com/egony/egony.github.io/refs/heads/master/Devices/Auto/Distributor/Notes/Wires.jpg)
+![Wires.jpg](https://raw.githubusercontent.com/egony/egony.github.io/refs/heads/master/Devices/Auto/Distributor/Notes/Wires.jpg)
 
 Бронепровода должны лежать именно так!
 
@@ -87,12 +90,12 @@
 
 > При замыкании контактов E1 и TE1 в диагностическом разъёме компьютер входит в режим [самодиагностики](https://ya.ru/search/?text=%D1%81%D0%B0%D0%BC%D0%BE%D0%B4%D0%B8%D0%B0%D0%B3%D0%BD%D0%BE%D1%81%D1%82%D0%B8%D0%BA%D0%B0+toyota+dlc1). Можно считать коды ошибок, выдаваемые через лампочку "Check Engine". Если ошибки есть, разберитесь с ними, прежде чем приступать к регулировке зажигания!
 
-![](https://raw.githubusercontent.com/egony/egony.github.io/refs/heads/master/Devices/Auto/Distributor/Notes/DLC1.jpg)
+![DLC1.jpg](https://raw.githubusercontent.com/egony/egony.github.io/refs/heads/master/Devices/Auto/Distributor/Notes/DLC1.jpg)
 
 - Подождать, когда двигатель выйдет в равномерный режим. Если запустился вентилятор радиатора, подождать, когда остановится.
 - [Стробоскопом](https://ya.ru/images/search?text=%D1%81%D1%82%D1%80%D0%BE%D0%B1%D0%BE%D1%81%D0%BA%D0%BE%D0%BF%20%D1%81%D1%82-01), направленным на шкив коленвала, оценить угол зажигания - он должен быть 10°, примерно как на фото ниже:
 
-![Шкив и метки можно выделить маркером](https://raw.githubusercontent.com/egony/egony.github.io/refs/heads/master/Devices/Auto/Distributor/Notes/Angle01.jpg)
+![Angle01.jpg](https://raw.githubusercontent.com/egony/egony.github.io/refs/heads/master/Devices/Auto/Distributor/Notes/Angle01.jpg)
 
 Шкив и метки можно выделить маркером
 
@@ -103,7 +106,7 @@
 
 Родной коммутатор, установленный внутри корпуса, от времени, бывает, расслаивается. Бывает, что он приходит в негодность из-за пробоя элементов (особенно у людей, любящих "проверить искру"). Он не вечен, короче. Но то, что он не надёжен - это миф. Нормально они ходят.
 
-Если таки ваш японский трамблер посетила боль умершего коммутатора, либо у вас китайский коммутатор - их можно менять только на родной японский или на выносной японский. Новый родной коммутатор стоит безумных денег, аналоги - китайский шлак, а выносной с разборки - вполне доступен.
+Если таки ваш японский трамблер посетила боль умершего коммутатора, либо у вас китайский коммутатор - их можно менять только на родной японский коммутатор или на выносной японский. Новый родной коммутатор стоит безумных денег, аналоги - китайский шлак, а выносной с разборки - вполне доступен.
 
 Я использую разные коммутаторы, какой будет у вас - могу сказать только в момент отправки. По моим наблюдениям, все коммутаторы ведут себя более менее одинаково. То есть, нет такого, что определенный коммутатор делает из машины ракету, а другой делает машину овощем.
 
@@ -115,47 +118,47 @@
 
 Не все трамблеры попадают ко мне в нормальном состоянии. Те, что можно без страха взять в руки - чистятся до состояния, когда с ними можно работать. Те же, что приходят в угашенном состоянии, в масле, пыли и грязи - разбираются до винтика и отмываются.
 
-![](https://raw.githubusercontent.com/egony/egony.github.io/refs/heads/master/Devices/Auto/Distributor/Notes/Disassembled.jpg)
+![Disassembled.jpg](https://raw.githubusercontent.com/egony/egony.github.io/refs/heads/master/Devices/Auto/Distributor/Notes/Disassembled.jpg)
 
 Далее составные части дефектуются и проверяются. Китайские б/у коммутаторы безоговорочно уходят в помойку, новые - раздариваются страждущим. Остальное - по обстановке - то, что можно использовать без ущерба функционалу - используется, несмотря на дефекты.
 
 Японские датчики коленвала и распредвала, если они еще рассыпались и не намотались на вал, я стараюсь аккуратно восстановить и залить компаундом. Эти датчики невозможно купить и спасать их имеет смысл:
 
-![Бывает сильно хуже :)](https://raw.githubusercontent.com/egony/egony.github.io/refs/heads/master/Devices/Auto/Distributor/Notes/Sensors_original.jpg)
+![Sensors\_original.jpg](https://raw.githubusercontent.com/egony/egony.github.io/refs/heads/master/Devices/Auto/Distributor/Notes/Sensors_original.jpg)
 
 Бывает сильно хуже :)
 
 Нет смысла менять крышку из-за незначительных косяков крепления. Ну и коммутаторы с разборок бывают в интересном состоянии. Бывает, что резьба на корпусе трамблера сорвана - это всё не существенно и восстановимо:
 
-![](https://raw.githubusercontent.com/egony/egony.github.io/refs/heads/master/Devices/Auto/Distributor/Notes/Kosiaki2.jpg)
+![Kosiaki2.jpg](https://raw.githubusercontent.com/egony/egony.github.io/refs/heads/master/Devices/Auto/Distributor/Notes/Kosiaki2.jpg)
 
 То, что невозможно использовать - заменяется на новое. Это и сломанные разъемы, и сальники с подшипниками, и мертвые датчики или катушки зажигания не в допуске:
 
-![](https://raw.githubusercontent.com/egony/egony.github.io/refs/heads/master/Devices/Auto/Distributor/Notes/Connectors.jpg)
+![Connectors.jpg](https://raw.githubusercontent.com/egony/egony.github.io/refs/heads/master/Devices/Auto/Distributor/Notes/Connectors.jpg)
 
 Китайские бегунки бывают "узкими" - такие тоже безоговорочно идут в помойку, хоть они и не сломаны:
 
-![](https://raw.githubusercontent.com/egony/egony.github.io/refs/heads/master/Devices/Auto/Distributor/Notes/Begunok1.jpg)
+![Begunok1.jpg](https://raw.githubusercontent.com/egony/egony.github.io/refs/heads/master/Devices/Auto/Distributor/Notes/Begunok1.jpg)
 
 На замену я стараюсь использовать оригинальные запчасти. Но времена такие, что трудно сказать, оригинал ли это :/
 
-![](https://raw.githubusercontent.com/egony/egony.github.io/refs/heads/master/Devices/Auto/Distributor/Notes/Parts.jpg)
+![Parts.jpg](https://raw.githubusercontent.com/egony/egony.github.io/refs/heads/master/Devices/Auto/Distributor/Notes/Parts.jpg)
 
 При ремонте трамблеров также есть место колхозу - иногда чего-то не хватает, что невозможно купить, и приходится изобретать.
 
 Вот, например, китайцы "тиграм мяса не докладывают" - сэкономили на прижимной пластине подшипника:
 
-![](https://raw.githubusercontent.com/egony/egony.github.io/refs/heads/master/Devices/Auto/Distributor/Notes/Kolhoz1.jpg)
+![Kolhoz1.jpg](https://raw.githubusercontent.com/egony/egony.github.io/refs/heads/master/Devices/Auto/Distributor/Notes/Kolhoz1.jpg)
 
 В общем, работа творческая :) И пыльная.
 
 ## О сальнике вала
 
-Отдельно хочется сказать про сальник вала. После ремонта трамблера именно он - слабое звено. Он другой. Он не отходит 30 лет и 300 тысяч, как оригинальный, не надейтесь. Сколько он отходит - не ясно.
+Отдельно хочется сказать про сальник вала. После ремонта трамблера именно он будет слабым звеном. Он другой. Он не отходит 30 лет и 300 тысяч, как оригинальный, не надейтесь. Сколько он отходит - не ясно.
 
 Оригинальный никогда не продавался отдельно и его никак не купить. Поэтому ставится то, что доступно.
 
-![Сальники. Слева - новый, справа - оригинальный.](https://raw.githubusercontent.com/egony/egony.github.io/refs/heads/master/Devices/Auto/Distributor/Notes/Seals.jpg)
+![Seals.jpg](https://raw.githubusercontent.com/egony/egony.github.io/refs/heads/master/Devices/Auto/Distributor/Notes/Seals.jpg)
 
 Сальники. Слева - новый, справа - оригинальный.
 
@@ -187,7 +190,7 @@
 
 Могу принять ваш мертвый трамблер в зачет цены. Могу отремонтировать и переделать ваш трамблер, но почти наверняка будет не дешевле чем с обменом вашего на мой.
 
-Переделанный японский трамблер будет стоить дороже, т.к. с ним очень много головняка при реставрации. Но он японский.
+Переделанный японский трамблер будет дорого, т.к. с ним очень много головняка при реставрации. Но он японский. Но уже не сравнится с новым японским.
 
 Переделанный из нового китайский тоже будет стоить дороже, т.к. в закупке он дороже китайского б/у трупа. Но он новый.
 
@@ -221,7 +224,6 @@
 
 ## Как приобрести
 
-Приобрести трамблер можно на [Avito](https://www.avito.ru/all?q=%D0%BF%D1%80%D0%BE%D1%84%D0%B8%D0%BB%D1%8C+Egony) (Egony) или обратившись [напрямую](http://t.me/Egony) ко мне.
+Приобрести трамблер можно на [Avito](https://www.avito.ru/all?q=%D1%82%D1%80%D0%B0%D0%BC%D0%B1%D0%BB%D0%B5%D1%80+Egony) (Egony) или обратившись [напрямую](http://t.me/Egony) ко мне.
 
-![](https://raw.githubusercontent.com/egony/egony.github.io/refs/heads/master/Devices/Auto/Distributor/Notes/Trambler_6-2.jpg)
-
+![Trambler\_6-2.jpg](https://raw.githubusercontent.com/egony/egony.github.io/refs/heads/master/Devices/Auto/Distributor/Notes/Trambler_6-2.jpg)
