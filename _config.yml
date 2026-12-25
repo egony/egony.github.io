@@ -1,6 +1,6 @@
 theme: jekyll-theme-cayman
 url: https://egony.github.io
-
+title: null
 plugins:
   - jekyll-sitemap
 
