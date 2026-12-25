@@ -1,7 +1,5 @@
 # Zigbee координатор V4 (USB стик на чипе cc2652p)
 
-[Egony](https://t.me/Egony)
-
 Старый добрый координатор на чипе cc2652p. Проверенный временем USB стик V4 стал основой сети Zigbee в тысячах умных домов. Стик является [рекомендованным](https://www.zigbee2mqtt.io/guide/adapters/zstack.html) устройством для Zigbee2MQTT. Работает и c ZHA. Выпускается с 2020 года. Разработан и производится в России.
 
 ![00\_stick\_v4.jpg](https://raw.githubusercontent.com/egony/egony.github.io/refs/heads/master/Devices/Stick_V4/images/00_stick_v4.jpg)
